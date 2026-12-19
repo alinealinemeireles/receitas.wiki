@@ -1,39 +1,33 @@
-Regras do projeto
+# Regras do projeto
 
 Estas regras devem ser respeitadas por todos os colaboradores.
 
-1. Nomeação dos ficheiros
+## 1. Nomeação dos ficheiros
 
-Utilizar letras minúsculas.
+- Utilizar letras minúsculas.
+- Não utilizar espaços.
+- Separar palavras com hífen.
+- Utilizar a extensão .md.
 
-Não utilizar espaços.
+Exemplo: `bolo-rei.md`
 
-Separar palavras com hífen.
+## 2. Organização do trabalho
 
-Utilizar a extensão .md.
+- Criar um branch por receita.
+- Não desenvolver diretamente no main.
+- Manter os ficheiros organizados.
 
-Exemplo: bolo-rei.md
+## 3. Pull Requests
 
-2. Organização do trabalho
+- Todas as alterações devem ser submetidas através de Pull Requests.
+- Cada Pull Request deve ser revisto antes de ser integrado no main.
+- Corrigir os problemas identificados durante a revisão.
 
-Criar um branch por receita.
+## 4. Commits
 
-Não desenvolver diretamente no main.
+- Utilizar mensagens claras e descritivas.
+- Cada commit deve representar uma alteração lógica.
 
-Manter os ficheiros organizados.
+## 5. Receitas
 
-3. Pull Requests
-
-Todas as alterações devem ser submetidas através de Pull Requests.
-
-Cada Pull Request deve ser revisto antes de ser integrado no main.
-
-Corrigir os problemas identificados durante a revisão.
-
-4. Commits
-
-Utilizar mensagens claras e descritivas.
-
-Cada commit deve representar uma alteração lógica.
-
-5. Todas as receitas devem ter uma lista de ingredientes.
+- Todas as receitas devem ter uma lista de ingredientes.
