@@ -35,3 +35,5 @@ Corrigir os problemas identificados durante a revisão.
 Utilizar mensagens claras e descritivas.
 
 Cada commit deve representar uma alteração lógica.
+
+5. Todas as receitas devem ter uma lista de ingredientes.
